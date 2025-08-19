@@ -72,9 +72,7 @@ const About = () => {
             </div>
 
             {/* Right Column - Skills & Image */}
-            <div className={`transition-all duration-1000 ease-out delay-300 ${
-              isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-            }`}>
+            <div className="opacity-100 translate-y-0"> {/* Removido condicionamento para garantir visibilidade */}
               {/* Profile Image */}
               <div className="mb-12">
                 <div className="aspect-[3/4] bg-gray-200 overflow-hidden">
