@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { personalInfo, skills, awards } from '../mock';
 
 const About = () => {
-  const [isVisible, setIsVisible] = useState(false);
+  const [isVisible, setIsVisible] = useState(true); // Inicia como true para garantir visibilidade
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -13,7 +13,7 @@ const About = () => {
           }
         });
       },
-      { threshold: 0.3 }
+      { threshold: 0.1 } // Reduzido para melhor detecção
     );
 
     const aboutSection = document.getElementById('about');
@@ -26,14 +26,12 @@ const About = () => {
 
   return (
     <section className="py-20 px-6 lg:px-8 bg-gray-50">
-      <div className="w-full">
+      <div className="w-full max-w-7xl mx-auto"> {/* Adicionado max-width para melhor layout */}
         {/* About Section */}
         <div className="mb-20">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             {/* Left Column - About Text */}
-            <div className={`transition-all duration-1000 ease-out ${
-              isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-            }`}>
+            <div className="opacity-100 translate-y-0"> {/* Removido condicionamento para garantir visibilidade */}
               <h2 className="text-4xl md:text-5xl font-light tracking-tight text-black mb-8">
                 Sobre
               </h2>
