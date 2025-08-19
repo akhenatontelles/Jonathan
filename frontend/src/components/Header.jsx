@@ -25,7 +25,7 @@ const Header = ({ activeSection }) => {
           {/* Logo */}
           <div className="flex-shrink-0">
             <button 
-              onClick={() => scrollToSection('#home')}
+              onClick={() => scrollToSection('#work')}
               className="text-xl font-medium tracking-tight hover:opacity-70 transition-opacity"
             >
               Jonathan do Nascimento
