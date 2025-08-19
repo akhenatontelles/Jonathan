@@ -3,16 +3,15 @@ import Header from './Header';
 import Hero from './Hero';
 import Work from './Work';
 import About from './About';
-import Awards from './Awards';
 import Contact from './Contact';
 import Footer from './Footer';
 
 const Home = () => {
-  const [activeSection, setActiveSection] = useState('home');
+  const [activeSection, setActiveSection] = useState('work');
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'work', 'about', 'awards', 'contact'];
+      const sections = ['work', 'about', 'contact'];
       const scrollPosition = window.scrollY + 100;
 
       sections.forEach(section => {
@@ -44,9 +43,6 @@ const Home = () => {
         </section>
         <section id="about">
           <About />
-        </section>
-        <section id="awards">
-          <Awards />
         </section>
         <section id="contact">
           <Contact />
