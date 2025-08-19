@@ -25,7 +25,7 @@ const Work = () => {
 
   return (
     <section className="py-20 px-6 lg:px-8 bg-white">
-      <div className="max-w-7xl mx-auto">
+      <div className="w-full">
         {/* Section Header */}
         <div className="mb-16">
           <h2 className="text-4xl md:text-5xl font-light tracking-tight text-black mb-4">
