@@ -34,7 +34,7 @@ const Footer = () => {
               Navegação
             </h4>
             <nav className="space-y-2">
-              {['Work', 'About', 'Awards', 'Contact'].map((item) => (
+              {['Work', 'About', 'Contact'].map((item) => (
                 <button
                   key={item}
                   onClick={() => {
