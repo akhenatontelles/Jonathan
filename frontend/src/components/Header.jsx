@@ -7,7 +7,6 @@ const Header = ({ activeSection }) => {
   const navigation = [
     { name: 'Work', href: '#work', id: 'work' },
     { name: 'About', href: '#about', id: 'about' },
-    { name: 'Awards', href: '#awards', id: 'awards' },
     { name: 'Contact', href: '#contact', id: 'contact' }
   ];
 
